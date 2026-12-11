@@ -1,16 +1,15 @@
 # Akhmad Zaki
 
-Membangun automasi dan tools yang menghubungkan layanan sehari-hari dengan AI.
+Software developer focused on JavaScript automation and practical tooling.
 
-## Proyek unggulan
+## Featured project
 
 ### [gsuite2omni](https://github.com/AkhmadZaki14/gsuite2omni)
-Automasi provisioning akun Google Workspace untuk OmniRoute AI Router menggunakan Camoufox.
+A Node.js command-line tool that automates Google Workspace account setup with OmniRoute. It uses Camoufox for browser automation and includes commands for adding, checking, and removing connected accounts.
 
-## Teknologi
+**Stack:** JavaScript, Node.js, Camoufox
 
-JavaScript · Lua · HTML · CSS
+## Links
 
----
-
-[GitHub](https://github.com/AkhmadZaki14)
+- [Source code](https://github.com/AkhmadZaki14/gsuite2omni)
+- [Issues and feature requests](https://github.com/AkhmadZaki14/gsuite2omni/issues)
