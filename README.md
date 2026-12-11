@@ -1,14 +1,13 @@
 <h1 align="center">Akhmad Zaki</h1>
-<p align="center">Software developer building applications, automation, and developer tools.</p>
+<p align="center">Software developer exploring practical applications, automation, and developer tools.</p>
 
 <p align="center">
-  <a href="https://github.com/AkhmadZaki14?tab=repositories">Repositories</a> ·
-  <a href="https://github.com/AkhmadZaki14/gsuite2omni">Selected project</a>
+  <a href="https://github.com/AkhmadZaki14?tab=repositories">Repositories</a>
 </p>
 
 ## About
 
-I explore software development through practical projects, with interests spanning automation, web development, and command-line tools.
+I build and learn through personal software projects, with interests in web development, scripting, and automation.
 
 ## Technologies
 
@@ -19,17 +18,8 @@ I explore software development through practical projects, with interests spanni
   <img src="https://img.shields.io/badge/Lua-222222?style=flat&logo=lua&logoColor=2C2D72" alt="Lua" />
 </p>
 
-## Selected project
+## GitHub metrics
 
-### [gsuite2omni](https://github.com/AkhmadZaki14/gsuite2omni)
-A JavaScript command-line project for browser-based account setup and management, built with Node.js and Camoufox.
+![GitHub metrics](./github-metrics.svg)
 
-## GitHub activity
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=AkhmadZaki14&show_icons=true&hide_title=true&theme=default" alt="GitHub account statistics for AkhmadZaki14" />
-</p>
-
----
-
-<p align="center"><a href="https://github.com/AkhmadZaki14">GitHub profile</a></p>
+<!-- Generated with lowlighter/metrics. Configure via .github/workflows/metrics.yml. -->
