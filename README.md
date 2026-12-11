@@ -14,15 +14,10 @@
 
 ## Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,js,ts,python,lua" alt="Rust, JavaScript, TypeScript, Python, and Lua" height="48">
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=tauri,laravel,react,expo" alt="Tauri, Laravel, React, and Expo" height="48">
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,nodejs" alt="Git, GitHub, and Node.js" height="48">
-</p>
+| Languages | Frameworks & Platforms | Tools |
+| --- | --- | --- |
+| <img src="https://skillicons.dev/icons?i=rust,js,ts,python,lua" alt="Rust, JavaScript, TypeScript, Python, and Lua" height="48"> | <img src="https://skillicons.dev/icons?i=tauri,laravel,react,expo" alt="Tauri, Laravel, React, and Expo" height="48"> | <img src="https://skillicons.dev/icons?i=git,github,nodejs" alt="Git, GitHub, and Node.js" height="48"> |
+| Rust · JavaScript · TypeScript · Python · Lua | Tauri · Laravel · React Native · Expo | Git · GitHub · Node.js |
 
 ## Featured Project
 
