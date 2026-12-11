@@ -26,10 +26,10 @@
 | [gsuite2omni](https://github.com/AkhmadZaki14/gsuite2omni) | CLI project for browser-based account setup and management. | JavaScript |
 
 <p align="center">
-  <img src="./assets/cat-typing.gif" width="64" height="64" alt="Pixel cat typing on a keyboard">
+  <img src="./assets/cat-typing.gif" width="120" height="120" alt="Pixel cat typing on a keyboard">
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDJ1aWd5dWNubm5wc2swMjg2cWw4anF5bzQ5dXl3dWVjeDVzaGluYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VkpfO6W4D7yB7vSjXy/giphy.gif" width="120" height="120" alt="Black cat making a playful gesture">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2l6OXNxbTNtMG00dGkzZGRhNWwzZXpncTF2NTEzazR3cnEyZWtjeiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/5yP9nav89beODJHSS9/giphy.gif" width="120" height="120" alt="Tabby cat reacting to a flashing light">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2l6OXNxbTNtMG00dGkzZGRhNWwzZXpncTF2NTEzazR3cnEyZWtjeiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1httjnlTs96JL6mJ4V/giphy.gif" width="120" height="118" alt="Animated cat clip">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2l6OXNxbTNtMG00dGkzZGRhNWwzZXpncTF2NTEzazR3cnEyZWtjeiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1httjnlTs96JL6mJ4V/giphy.gif" width="120" height="120" alt="Animated cat clip">
 </p>
 
 ## GitHub Stats
