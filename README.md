@@ -26,7 +26,13 @@
 | --- | --- | --- |
 | [gsuite2omni](https://github.com/AkhmadZaki14/gsuite2omni) | CLI project for browser-based account setup and management. | JavaScript |
 
-<p align="center"><img src="./assets/cat-typing.gif" width="64" height="64" alt="Pixel cat typing on a keyboard"></p>
+<p align="center">
+  <img src="./assets/cat-typing.gif" width="64" height="64" alt="Pixel cat typing on a keyboard">
+  <img src="./assets/cats/typing-fast.gif" width="140" height="140" alt="Animated cat typing quickly">
+  <img src="./assets/cats/cool-cats.gif" width="180" height="101" alt="Two animated cats">
+  <img src="./assets/cats/octocats.gif" width="160" height="98" alt="Animated Octocats">
+  <img src="./assets/cats/cat-mouse.gif" width="280" height="13" alt="Animated cat chasing a mouse">
+</p>
 
 ## GitHub Stats
 
